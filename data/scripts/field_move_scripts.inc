@@ -622,9 +622,6 @@ EventScript_FollowerJumpWest:
 	waitmovement 0
 	return
 
-EventScript_EndSmash::
-	releaseall
-	end
 
 Movement_WalkUp:
 	walk_up
