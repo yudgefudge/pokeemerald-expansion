@@ -4,6 +4,19 @@
 #include "global.h"
 #include "constants/field_move.h"
 
+struct FieldMoveUnlock
+{
+    bool32 (*isUnlockedFunc)(enum FieldMove);
+    const u8 *lockedMessage;
+};
+
+enum FieldMoveUnlockType
+{
+    CANT_UNLOCK,
+    ALWAYS_UNLOCKED,
+    BADGE_UNLOCK,
+    FIELD_MOVE_UNLOCK_COUNT
+};
 // Tracks whether a field move is being used via a Pokémon or an item
 enum {
     FIELD_MOVE_SOURCE_POKEMON,  // Field move is used via a Pokémon that knows/can learn the move

@@ -144,6 +144,10 @@ EventScript_SmashRock::
     releaseall
     end
 
+    EventScript_EndSmash::
+	releaseall
+	end
+
 @ --- Text ---
 Text_WantToSmashWithPokemon:
     .string "This rock may be breakable.\n"

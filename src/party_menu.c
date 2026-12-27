@@ -2988,6 +2988,7 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 // modified for field move implementation
 {
     u8 i, j;
+    u16 species = GetMonData(&mons[slotId], MON_DATA_SPECIES);
 
     sPartyMenuInternal->numActions = 0;
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
